@@ -3,7 +3,7 @@
 [![PyPI version py_vapid](https://badge.fury.io/py/py-vapid.svg)](https://pypi.org/project/py-vapid/)
 
 This library is available on [pypi as py-vapid](https://pypi.python.org/pypi/py-vapid).
-Source is available on [github](https://github.com/mozilla-services/vapid).
+Source is available on [github](https://github.com/web-push-libs/vapid).
 Please note: This library was designated as a `Critical Project` by PyPi, it is currently
 maintained by [a single person](https://xkcd.com/2347/). I still accept PRs and Issues, but
 make of that what you will.

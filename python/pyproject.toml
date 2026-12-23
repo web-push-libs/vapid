@@ -24,7 +24,7 @@ test = ["pytest", "mock>=1.0", "coverage", "flake8"]
 
 
 [project.urls]
-Homepage = "https://github.com/mozilla-services/vapid"
+Homepage = "https://github.com/web-push-libs/vapid"
 
 [project.scripts]
 vapid = "py_vapid.main:main"
